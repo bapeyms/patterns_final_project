@@ -28,7 +28,8 @@ int main() {
 
         if (choice == 0) break;
 
-        switch (choice) {
+        switch (choice) 
+        {
         case 1:
             manager.AddTask();
             break;
@@ -81,7 +82,8 @@ int main() {
             {
                 std::cout << "\n--- CURRENT TASKS ---" << std::endl;
                 Task* list = manager.getTasks();
-                for (int i = 0; i < manager.getSize(); i++) {
+                for (int i = 0; i < manager.getSize(); i++) 
+                {
                     std::cout << "Task #" << i + 1 << ":" << std::endl;
                     list[i].Show();
                     std::cout << "--------------------" << std::endl;
